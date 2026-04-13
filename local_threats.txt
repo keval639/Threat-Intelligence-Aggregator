@@ -1,0 +1,14 @@
+# Internal Threat Intelligence Feed - Jan 2026
+# Confirmed malicious indicators
+
+192.168.1.55
+10.0.0.99
+bad-hacker-site.com
+phishing-login.net
+
+# Suspicious file hash (MD5)
+5d41402abc4b2a76b9719d911017c592
+
+# These IPs were attacking the firewall
+45.33.32.156
+104.244.42.129
